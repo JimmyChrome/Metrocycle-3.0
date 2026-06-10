@@ -32,8 +32,8 @@ MonoBehaviour:
       viewLaneChanges: 0
     waypointDistance: 4
   roadDefaults:
-    nrOfLanes: 19
-    laneWidth: 2.4
+    nrOfLanes: 10
+    laneWidth: 4.75
     waypointDistance: 3
   roadColors:
     textColor: {r: 1, g: 1, b: 1, a: 1}
