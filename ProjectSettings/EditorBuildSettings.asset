@@ -7,7 +7,7 @@ EditorBuildSettings:
   m_Scenes:
   - enabled: 1
     path: Assets/Scenes/Title.unity
-    guid: c8df9f9fae0e37c4bb164eed8881cf32
+    guid: 40f379e7d8d1bab4ba30cbfb60340f8c
   - enabled: 1
     path: Assets/Scenes/Start Screen.unity
     guid: eeec97e0996ac4f4fa8a6676b9c33530
@@ -30,7 +30,7 @@ EditorBuildSettings:
     path: Assets/Scenes/Basic_Intersection_Motorcycle.unity
     guid: 1989da6ad07fbd07a98b49393c05c86b
   - enabled: 1
-    path: Assets/Scenes/Basic_Multilane_Motorcycle.unity
+    path: Assets/Scenes/Basic_Multilane_Motorcycle Challenge.unity
     guid: d515d7d18b774823795b52994b330e35
   - enabled: 1
     path: Assets/Scenes/Basic_Straight_Bicycle.unity
@@ -42,18 +42,30 @@ EditorBuildSettings:
     path: Assets/Scenes/Basic_Intersection_Bicycle.unity
     guid: ed535b9fee72161078af4ddb66b3ad14
   - enabled: 1
-    path: Assets/Scenes/Basic_Multilane_Bicycle.unity
-    guid: 653deab41ef70db1fbfc1136c11654a1
+    path: Assets/Scenes/Basic_Multilane_Bicycle Challenge.unity
+    guid: e7bfe355a9cdad14cb92f7d988ed60d5
   - enabled: 1
-    path: Assets/Scenes/Advanced_Commonwealth_Motorcycle.unity
+    path: Assets/Scenes/Advanced_Commonwealth_Motorcycle Challenge.unity
     guid: c3915b399d1a96c48baa9af2adaefbb3
   - enabled: 1
-    path: Assets/Scenes/Advanced_EDSA_Motorcycle.unity
-    guid: b9bf0939d3ecaddba962997d4bedf2a9
+    path: Assets/Scenes/Advanced_EDSA_Motorcycle Challenge.unity
+    guid: 6fece843931663b419a427094bbc6b06
   - enabled: 1
     path: Assets/Scenes/Advanced_Commonwealth_Bicycle.unity
     guid: a65b0e4384fdf2446a941d50dbb286c2
   - enabled: 1
+    path: Assets/Scenes/Advanced_EDSA_Bicycle Challenge.unity
+    guid: e2f84b91b9bbe5c488ee6d9ab835ddba
+  - enabled: 0
+    path: Assets/Scenes/Basic_Multilane_Bicycle.unity
+    guid: 653deab41ef70db1fbfc1136c11654a1
+  - enabled: 0
+    path: Assets/Scenes/Basic_Multilane_Motorcycle.unity
+    guid: 6c9c6556efd41c94baba8708c367cd61
+  - enabled: 0
+    path: Assets/Scenes/Advanced_EDSA_Motorcycle.unity
+    guid: b9bf0939d3ecaddba962997d4bedf2a9
+  - enabled: 0
     path: Assets/Scenes/Advanced_EDSA_Bicycle.unity
     guid: daf4e587317ba731690cc3bb0dda6550
   - enabled: 0

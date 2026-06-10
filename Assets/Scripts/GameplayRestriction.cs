@@ -23,22 +23,24 @@ public class GameplayRestriction : MonoBehaviour
                 scenarioSceneStarter.StartScene("Tutorial_Bicycle");
             }
         }
-
-        if (PlayerPrefs.GetInt($"{vehicle}_BasicCompleted", 0) < 4)
+    
+        if (PlayerPrefs.GetInt($"{vehicle}_BasicCompleted", 0) < 6)
         {
             Debug.Log("Basic tutorial not completed");
-            if (vehicle == "Motorcycle")
+            /*if (vehicle == "Motorcycle")
             {
                 MotorcycleAdvancedSet.GetComponent<Button>().interactable = false;
                 // TextMeshProUGUI advancedText = MotorcycleAdvancedSet.GetComponentInChildren<TextMeshProUGUI>();
                 // advancedText.text = "Complete Basic Scenarios First";
             }
-            else
+            */
+            if (vehicle == "Bicycle")
             {
                 BicycleAdvancedSet.GetComponent<Button>().interactable = false;
                 // TextMeshProUGUI advancedText = BicycleAdvancedSet.GetComponentInChildren<TextMeshProUGUI>();
                 // advancedText.text = "Complete Basic Scenarios First";
             }
         }
+    
     }
 }

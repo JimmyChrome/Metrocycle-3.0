@@ -23,7 +23,7 @@ MonoBehaviour:
   viewRoadsSave:
     viewRoadsSettings:
       viewLanes: 1
-      viewWaypoints: 0
+      viewWaypoints: 1
       viewLaneChanges: 1
   connectRoadsSave:
     viewRoadsSettings:
@@ -32,9 +32,9 @@ MonoBehaviour:
       viewLaneChanges: 0
     waypointDistance: 4
   roadDefaults:
-    nrOfLanes: 6
-    laneWidth: 9
-    waypointDistance: 4
+    nrOfLanes: 19
+    laneWidth: 2.4
+    waypointDistance: 3
   roadColors:
     textColor: {r: 1, g: 1, b: 1, a: 1}
     roadColor: {r: 0, g: 1, b: 0, a: 1}
@@ -60,7 +60,7 @@ MonoBehaviour:
     active: 00000001
   allWaypointsSettings:
     showConnections: 1
-    showOtherLanes: 0
+    showOtherLanes: 1
     showSpeed: 0
     showCars: 0
   disconnectedWaypointsSettings:
@@ -84,8 +84,8 @@ MonoBehaviour:
       viewWaypoints: 1
       viewLaneChanges: 1
     moveTool: 1
-    maxSpeed: 50
-    globalCarList: 00000000
+    maxSpeed: 60
+    globalCarList: 000000000100000002000000
   speedEditedWaypointsSettings:
     showConnections: 0
     showOtherLanes: 0
@@ -105,7 +105,10 @@ MonoBehaviour:
     routesColor:
     - {r: 1, g: 1, b: 1, a: 1}
     - {r: 1, g: 1, b: 1, a: 1}
-    active: 0101
+    - {r: 1, g: 0.21176471, b: 1, a: 1}
+    - {r: 1, g: 1, b: 1, a: 1}
+    - {r: 0.9433962, g: 0.031149892, b: 0.031149892, a: 1}
+    active: 0101010101
   intersectionSave:
     showAll: 0
     showExit: 1
